@@ -1,31 +1,26 @@
 /**
- * Dr. Fitore Grezda Qerimi — Site Configuration
- * Update these values before deploying to GitHub.
+ * Klinika Dentare Eurodent — Site Configuration
  */
 const SITE_CONFIG = {
-  doctorName: 'Dr. Fitore Grezda Qerimi',
-  tagline: 'Cosmetic & Restorative Dentistry',
-  phone: '+383 49 356 444',
-  phoneRaw: '38349356444',
-  email: 'info@drfitore.com',
+  doctorName: 'Dr. Edlira Haxhiu Bacaj',
+  clinicName: 'Eurodent',
+  tagline: 'Dental Clinic · Vlorë',
+  phone: '+355 69 224 1230',
+  phoneRaw: '355692241230',
+  phoneAlt: '+355 33 222 728',
+  email: 'info@eurodent-vlore.com',
   instagram: {
-    handle: 'fitoregrezda.qerimi',
-    url: 'https://www.instagram.com/fitoregrezda.qerimi/',
-    // Live feed: Behold widget ID (free at https://behold.so)
+    handle: 'eurodent.vlore',
+    url: 'https://www.instagram.com/eurodent.vlore/',
     beholdWidgetId: '',
-    // LightWidget embed URL (free at https://lightwidget.com) — best live grid
     lightWidgetUrl: '',
-    // SnapWidget embed URL (free at https://snapwidget.com) — alternative
     snapWidgetUrl: '',
-    // Fallback post URLs for embed
     postUrls: [],
   },
-  clinic: {
-    handle: 'medicaldent.ks',
-    url: 'https://www.instagram.com/medicaldent.ks/',
-  },
-  defaultLang: 'en',
-  location: 'Gjakovë | Kosovo',
+  virtualTour: 'https://my.matterport.com/show/?m=XgWBAaO5Ksr',
+  defaultLang: 'sq',
+  location: 'Lagjia Pavarësia, Bulevardi Ismail Qemali, përballë Stadiumit Flamurtari, Vlorë',
+  locationShort: 'Vlorë | Albania',
   workingHours: {
     weekdays: '09:00 – 18:00',
     saturday: '09:00 – 14:00',

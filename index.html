@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dr. Fitore Grezda Qerimi — Luxury cosmetic & restorative dentistry. Veneers, E-max, Zirconia prosthetics, teeth whitening. Gjakovë, Kosovo.">
-  <meta name="theme-color" content="#4a9fd4">
-  <title>Dr. Fitore Grezda Qerimi | Luxury Cosmetic Dentistry</title>
+  <meta name="description" content="Klinika Dentare Eurodent — shërbime dentare, kirurgji orale & implante, dizajn estetik i buzëqeshjes, ortodonci. Dr. Edlira Haxhiu Bacaj. Vlorë, Shqipëri.">
+  <meta name="theme-color" content="#3d8fc4">
+  <title>Eurodent | Klinika Dentare Vlorë</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,17 +16,15 @@
 </head>
 <body>
 
-  <!-- Drawer overlay -->
   <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
 
-  <!-- Header — logo + burger only -->
   <header class="header header--hero" id="header">
     <div class="container header__inner">
       <a href="#home" class="logo">
-        <img src="images/logo.png" alt="Dr. Fitore Grezda Logo" class="logo__img">
+        <img src="images/logo.png" alt="Eurodent Logo" class="logo__img">
         <div class="logo__text">
-          <span class="logo__name">Dr. Fitore Grezda</span>
-          <span class="logo__tagline" data-i18n="logo.tagline">Cosmetic Dentistry</span>
+          <span class="logo__name">Eurodent</span>
+          <span class="logo__tagline" data-i18n="logo.tagline">Klinikë Dentare · Vlorë</span>
         </div>
       </a>
 
@@ -38,46 +36,56 @@
     </div>
   </header>
 
-  <!-- Minimal burger drawer — language + book only -->
   <aside class="drawer" id="drawer" aria-hidden="true">
     <div class="drawer__inner">
-      <p class="drawer__label" data-i18n="nav.menu">Menu</p>
+      <p class="drawer__label" data-i18n="nav.menu">Menyja</p>
+      <nav class="drawer__nav">
+        <a href="#services" data-i18n="nav.services">Shërbimet</a>
+        <a href="#about" data-i18n="nav.about">Rreth Nesh</a>
+        <a href="#doctors" data-i18n="nav.doctors">Doktorët</a>
+        <a href="#team" data-i18n="nav.team">Ekipi</a>
+        <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
+      </nav>
       <div class="lang-switch drawer__lang" role="group" aria-label="Language">
-        <button type="button" class="lang-switch__btn active" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" class="lang-switch__btn" data-lang="sq" aria-pressed="false">SQ</button>
+        <button type="button" class="lang-switch__btn active" data-lang="sq" aria-pressed="true">SQ</button>
+        <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <a href="#booking" class="btn btn--primary drawer__book" data-i18n="nav.book">Book Now</a>
+      <a href="#booking" class="btn btn--primary drawer__book" data-i18n="nav.book">Rezervo</a>
     </div>
   </aside>
 
-  <!-- Hero — doctor photo header, essentials only -->
+  <!-- Hero — v1.mp4 video header -->
   <section class="hero-shell" id="home">
     <div class="hero-shell__media" aria-hidden="true">
-      <img src="images/doctor.jpg" alt="" class="hero-shell__bg" loading="eager">
+      <video class="hero-shell__bg hero-shell__video" autoplay muted loop playsinline poster="images/teampic.png">
+        <source src="images/v1.mp4" type="video/mp4">
+      </video>
       <div class="hero-shell__overlay"></div>
     </div>
 
     <div class="hero-shell__body">
       <div class="container hero-shell__content reveal">
+        <p class="hero__brand">Eurodent</p>
         <h1 class="hero__title">
-          <span data-i18n="hero.title1">Your Smile,</span><br>
-          <span data-i18n="hero.title2">Our Masterpiece</span>
+          <span data-i18n="hero.title1">Buzëqeshja Juaj,</span><br>
+          <span data-i18n="hero.title2">Pasioni Ynë</span>
         </h1>
         <p class="hero__subtitle" data-i18n="hero.subtitle">
-          Experience world-class cosmetic and restorative dentistry with Dr. Fitore Grezda Qerimi — specializing in veneers, E-max & Zirconia prosthetics.
+          Kujdes dentar modern në Vlorë — implante, dizajn estetik i buzëqeshjes, kirurgji orale dhe ortodonci me Dr. Edlira Haxhiu Bacaj dhe ekipin Eurodent.
         </p>
         <div class="hero__actions">
           <a href="#booking" class="btn btn--primary btn--glow btn--pulse">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <span data-i18n="hero.bookBtn">Book Appointment</span>
+            <span data-i18n="hero.bookBtn">Rezervo Termin</span>
           </a>
-          <a href="#services" class="btn btn--glass" data-i18n="hero.exploreBtn">Explore Services</a>
+          <a href="#services" class="btn btn--glass" data-i18n="hero.exploreBtn">Shiko Shërbimet</a>
+          <a href="https://my.matterport.com/show/?m=XgWBAaO5Ksr" target="_blank" rel="noopener" class="btn btn--glass" data-i18n="hero.tourBtn">Tur Virtual</a>
         </div>
       </div>
     </div>
 
     <a href="#services" class="hero-scroll" aria-label="Scroll to services">
-      <span class="hero-scroll__text" data-i18n="hero.scrollDown">Swipe down</span>
+      <span class="hero-scroll__text" data-i18n="hero.scrollDown">Rrëshqit poshtë</span>
       <span class="hero-scroll__arrow">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
       </span>
@@ -92,123 +100,124 @@
   <section class="section section--alt" id="services">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="services.label">What We Offer</span>
-        <h2 class="section__title" data-i18n="services.title">Signature Treatments</h2>
-        <p class="section__desc" data-i18n="services.desc">Precision-crafted dental solutions using the finest materials — for a smile that radiates confidence and luxury.</p>
+        <span class="section__label" data-i18n="services.label">Çfarë Ofrojmë</span>
+        <h2 class="section__title" data-i18n="services.title">Trajtimet Tona</h2>
+        <p class="section__desc" data-i18n="services.desc">Nga kujdesi i përditshëm deri te implantet dhe dizajni i buzëqeshjes — precizion, teknologji dhe qasje e butë.</p>
       </div>
 
       <div class="services__grid">
         <article class="service-card reveal">
-          <div class="service-card__icon">✨</div>
-          <h3 class="service-card__title" data-i18n="services.s1title">Resin Composite Veneers</h3>
-          <p class="service-card__subtitle" data-i18n="services.s1sub">Mbushje Estetike</p>
-          <p class="service-card__desc" data-i18n="services.s1desc">Transform your smile with ultra-thin, natural-looking composite veneers.</p>
+          <div class="service-card__icon">🦷</div>
+          <h3 class="service-card__title" data-i18n="services.s1title">Shërbime Dentare</h3>
+          <p class="service-card__subtitle" data-i18n="services.s1sub">Kujdes i Përgjithshëm & Parandalues</p>
+          <p class="service-card__desc" data-i18n="services.s1desc">Kontrolle të plota, pastrim, mbushje dhe kujdes restaurues për një buzëqeshje të shëndetshme.</p>
           <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s1t1">Same-Day Results</span>
-            <span class="service-card__tag" data-i18n="services.s1t2">Natural Look</span>
-            <span class="service-card__tag" data-i18n="services.s1t3">Minimally Invasive</span>
+            <span class="service-card__tag" data-i18n="services.s1t1">Kontrolle</span>
+            <span class="service-card__tag" data-i18n="services.s1t2">Pastrim</span>
+            <span class="service-card__tag" data-i18n="services.s1t3">Restauruese</span>
           </div>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">💎</div>
-          <h3 class="service-card__title" data-i18n="services.s2title">Cosmetic Dentistry</h3>
-          <p class="service-card__subtitle" data-i18n="services.s2sub">Comprehensive Smile Design</p>
-          <p class="service-card__desc" data-i18n="services.s2desc">Full smile makeovers tailored to your facial features.</p>
+          <div class="service-card__icon">🔬</div>
+          <h3 class="service-card__title" data-i18n="services.s2title">Kirurgji Orale / Implante</h3>
+          <p class="service-card__subtitle" data-i18n="services.s2sub">Oral Surgery & Implants</p>
+          <p class="service-card__desc" data-i18n="services.s2desc">Implantologji e avancuar dhe kirurgji orale me planifikim digjital për rezultate të qëndrueshme dhe natyrale.</p>
           <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s2t1">Smile Design</span>
-            <span class="service-card__tag" data-i18n="services.s2t2">Digital Planning</span>
-            <span class="service-card__tag" data-i18n="services.s2t3">Personalized</span>
+            <span class="service-card__tag" data-i18n="services.s2t1">Implante</span>
+            <span class="service-card__tag" data-i18n="services.s2t2">Planifikim Digjital</span>
+            <span class="service-card__tag" data-i18n="services.s2t3">Kujdes Kirurgjik</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon">✨</div>
+          <h3 class="service-card__title" data-i18n="services.s3title">Dizajn Estetik i Buzëqeshjes</h3>
+          <p class="service-card__subtitle" data-i18n="services.s3sub">Aesthetic Smile Design</p>
+          <p class="service-card__desc" data-i18n="services.s3desc">Transformime estetike të personalizuara — faseta, zbardhim dhe dizajn proporcional i buzëqeshjes.</p>
+          <div class="service-card__tags">
+            <span class="service-card__tag" data-i18n="services.s3t1">Dizajn Buzëqeshjeje</span>
+            <span class="service-card__tag" data-i18n="services.s3t2">Faseta</span>
+            <span class="service-card__tag" data-i18n="services.s3t3">Zbardhim</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon">📐</div>
+          <h3 class="service-card__title" data-i18n="services.s4title">Ortodonci</h3>
+          <p class="service-card__subtitle" data-i18n="services.s4sub">Teeth Straightening</p>
+          <p class="service-card__desc" data-i18n="services.s4desc">Drejtimi i dhëmbëve për fëmijë dhe të rritur — alignerë të qartë dhe zgjidhje klasike ortodontike.</p>
+          <div class="service-card__tags">
+            <span class="service-card__tag" data-i18n="services.s4t1">Alignerë</span>
+            <span class="service-card__tag" data-i18n="services.s4t2">Aparate</span>
+            <span class="service-card__tag" data-i18n="services.s4t3">Të Gjitha Moshat</span>
           </div>
         </article>
 
         <article class="service-card reveal">
           <div class="service-card__icon">👑</div>
-          <h3 class="service-card__title" data-i18n="services.s3title">E-max & Zirconia Prosthetics</h3>
-          <p class="service-card__subtitle" data-i18n="services.s3sub">Ura Zirkoni · Premium Crowns</p>
-          <p class="service-card__desc" data-i18n="services.s3desc">State-of-the-art E-max and Zirconia crowns and bridges.</p>
+          <h3 class="service-card__title" data-i18n="services.s5title">Protetikë</h3>
+          <p class="service-card__subtitle" data-i18n="services.s5sub">Prosthetic Dentistry</p>
+          <p class="service-card__desc" data-i18n="services.s5desc">Kurora, ura dhe restaurime të plota për fortësi, komfort dhe estetikë natyrale.</p>
           <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s3t1">E-max</span>
-            <span class="service-card__tag" data-i18n="services.s3t2">Zirconia</span>
-            <span class="service-card__tag" data-i18n="services.s3t3">CAD/CAM Precision</span>
+            <span class="service-card__tag" data-i18n="services.s5t1">Kurora</span>
+            <span class="service-card__tag" data-i18n="services.s5t2">Ura</span>
+            <span class="service-card__tag" data-i18n="services.s5t3">Pamje Natyrale</span>
           </div>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">🌟</div>
-          <h3 class="service-card__title" data-i18n="services.s4title">Teeth Whitening</h3>
-          <p class="service-card__subtitle" data-i18n="services.s4sub">Zbardhimi i Dhëmbëve</p>
-          <p class="service-card__desc" data-i18n="services.s4desc">Professional-grade whitening for a brilliantly luminous smile.</p>
+          <div class="service-card__icon">💚</div>
+          <h3 class="service-card__title" data-i18n="services.s6title">Terapi Dentare</h3>
+          <p class="service-card__subtitle" data-i18n="services.s6sub">Dental Therapy</p>
+          <p class="service-card__desc" data-i18n="services.s6desc">Terapi e kanalit, kujdes i mishrave dhe trajtim i sëmundjeve dentare në një mjedis të qetë dhe modern.</p>
           <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s4t1">Professional Grade</span>
-            <span class="service-card__tag" data-i18n="services.s4t2">Safe & Effective</span>
-            <span class="service-card__tag" data-i18n="services.s4t3">Instant Glow</span>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon">🦷</div>
-          <h3 class="service-card__title" data-i18n="services.s5title">Zirconia Bridges</h3>
-          <p class="service-card__subtitle" data-i18n="services.s5sub">Ura Zirkoni</p>
-          <p class="service-card__desc" data-i18n="services.s5desc">Replace missing teeth with ultra-strong zirconia bridges.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s5t1">Metal-Free</span>
-            <span class="service-card__tag" data-i18n="services.s5t2">Long-Lasting</span>
-            <span class="service-card__tag" data-i18n="services.s5t3">Natural Feel</span>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon">🏥</div>
-          <h3 class="service-card__title" data-i18n="services.s6title">Dental Surgery</h3>
-          <p class="service-card__subtitle" data-i18n="services.s6sub">Oral & Surgical Care</p>
-          <p class="service-card__desc" data-i18n="services.s6desc">Comprehensive dental surgery with modern techniques.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s6t1">Modern Techniques</span>
-            <span class="service-card__tag" data-i18n="services.s6t2">Gentle Care</span>
-            <span class="service-card__tag" data-i18n="services.s6t3">Full Recovery Support</span>
+            <span class="service-card__tag" data-i18n="services.s6t1">Endodonci</span>
+            <span class="service-card__tag" data-i18n="services.s6t2">Periodonci</span>
+            <span class="service-card__tag" data-i18n="services.s6t3">Kujdes i Butë</span>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- About -->
+  <!-- About clinic + video -->
   <section class="section" id="about">
     <div class="container about">
-      <div class="about__video-wrap reveal">
-        <video class="about__video" id="about-video" controls poster="images/doctor.jpg" preload="metadata">
-          <source src="images/video1.mp4" type="video/mp4">
-        </video>
-        <div class="about__video-overlay"></div>
+      <div class="about__media reveal">
+        <div class="about__video-wrap about__video-wrap--lg">
+          <video class="about__video" id="about-video" controls poster="images/clinic-care.png" preload="metadata">
+            <source src="images/video2.mp4" type="video/mp4">
+          </video>
+        </div>
       </div>
 
       <div class="about__content reveal">
-        <span class="section__label" data-i18n="about.label">Meet Your Doctor</span>
-        <h2 data-i18n="about.title">Dr. Fitore Grezda Qerimi</h2>
-        <p data-i18n="about.p1">Dentist & Dental Surgeon specializing in cosmetic and restorative dentistry.</p>
-        <p data-i18n="about.p2">Using premium materials like E-max and Zirconia, every treatment is crafted to the highest standards.</p>
+        <span class="section__label" data-i18n="about.label">Njihuni me Klinikën</span>
+        <h2 data-i18n="about.title">Klinika Dentare Eurodent</h2>
+        <p data-i18n="about.p1">Themeluar në vitin 2000, Klinika Dentare Eurodent sjell përvojë klinike të pjekur dhe teknologji moderne në Vlorë — e udhëhequr nga Dr. Edlira Haxhiu Bacaj.</p>
+        <p data-i18n="about.p2">Nga implantet dhe kirurgjia orale deri te dizajni estetik i buzëqeshjes dhe ortodoncia, çdo trajtim planifikohet me precizion dhe kryhet me kujdes.</p>
 
         <div class="about__features">
           <div class="about__feature">
-            <div class="about__feature-icon">🎓</div>
+            <div class="about__feature-icon">🏛️</div>
             <div>
-              <strong data-i18n="about.f1title">Expert Specialist</strong>
-              <span data-i18n="about.f1sub">Cosmetic & restorative dentistry focus</span>
+              <strong data-i18n="about.f1title">Që nga 2000</strong>
+              <span data-i18n="about.f1sub">Kujdes dentar i besueshëm në Vlorë</span>
             </div>
           </div>
           <div class="about__feature">
-            <div class="about__feature-icon">💎</div>
+            <div class="about__feature-icon">📡</div>
             <div>
-              <strong data-i18n="about.f2title">Premium Materials</strong>
-              <span data-i18n="about.f2sub">E-max, Zirconia & composite veneers</span>
+              <strong data-i18n="about.f2title">Teknologji Moderne</strong>
+              <span data-i18n="about.f2sub">Imazheri digjitale & implantologji e avancuar</span>
             </div>
           </div>
           <div class="about__feature">
             <div class="about__feature-icon">🤝</div>
             <div>
-              <strong data-i18n="about.f3title">Patient-Centered Care</strong>
-              <span data-i18n="about.f3sub">Personalized treatment for every smile</span>
+              <strong data-i18n="about.f3title">E Përqendruar te Pacienti</strong>
+              <span data-i18n="about.f3sub">Kujdes i qetë për çdo buzëqeshje</span>
             </div>
           </div>
         </div>
@@ -216,13 +225,80 @@
     </div>
   </section>
 
-  <!-- Instagram Live Window -->
+  <!-- Meet our doctors — dr1 & dr2 -->
+  <section class="section section--alt" id="doctors">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label" data-i18n="doctors.label">Specialistët Tanë</span>
+        <h2 class="section__title" data-i18n="doctors.title">Njihuni me Doktorët</h2>
+        <p class="section__desc" data-i18n="doctors.desc">Eksperiencë, kujdes dhe profesionalizëm — doktorët e Eurodent janë këtu për buzëqeshjen tuaj.</p>
+      </div>
+
+      <div class="doctors__grid">
+        <figure class="doctor-card reveal">
+          <div class="doctor-card__photo">
+            <img src="images/dr2.png" alt="Dr. Edlira Haxhiu Bacaj" loading="lazy">
+          </div>
+          <figcaption class="doctor-card__info">
+            <strong>Dr. Edlira Haxhiu Bacaj</strong>
+            <span data-i18n="doctors.d1role">Stomatologe · Udhëheqëse e Klinikës</span>
+          </figcaption>
+        </figure>
+        <figure class="doctor-card reveal">
+          <div class="doctor-card__photo">
+            <img src="images/dr1.png" alt="Eurodent doctor" loading="lazy">
+          </div>
+          <figcaption class="doctor-card__info">
+            <strong data-i18n="doctors.d2name">Doktor Eurodent</strong>
+            <span data-i18n="doctors.d2role">Stomatolog · Kirurgji & Implante</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team photo -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label" data-i18n="team.label">Njerëzit Tanë</span>
+        <h2 class="section__title" data-i18n="team.title">Ekipi Eurodent</h2>
+        <p class="section__desc" data-i18n="team.desc">Një ekip klinik i përkushtuar që punon së bashku për komfortin, shëndetin dhe besimin tuaj.</p>
+      </div>
+
+      <div class="team__hero reveal">
+        <img src="images/teampic.png" alt="Eurodent team" class="team__hero-img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery — professional clinic photos only -->
+  <section class="section section--alt" id="gallery">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label" data-i18n="gallery.label">Brenda Klinikës</span>
+        <h2 class="section__title" data-i18n="gallery.title">Kujdesi në Veprim</h2>
+        <p class="section__desc" data-i18n="gallery.desc">Dhoma moderne trajtimi, diagnostikë digjitale dhe një hapësirë mikpritëse për çdo vizitë.</p>
+      </div>
+
+      <div class="gallery__grid gallery__grid--clinic">
+        <figure class="gallery__item reveal">
+          <img src="images/clinic-care.png" alt="Eurodent patient care" loading="lazy">
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/clinic-treatment.png" alt="Eurodent treatment room" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram -->
   <section class="section instagram" id="instagram">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="instagram.label">Follow Our Journey</span>
-        <h2 class="section__title" data-i18n="instagram.title">Live from Instagram</h2>
-        <p class="section__desc" data-i18n="instagram.desc">Scroll through the latest posts from our clinic — updated live from @fitoregrezda.qerimi</p>
+        <span class="section__label" data-i18n="instagram.label">Ndiqni Udhëtimin Tonë</span>
+        <h2 class="section__title" data-i18n="instagram.title">Live nga Instagram</h2>
+        <p class="section__desc" data-i18n="instagram.desc">Shfletoni postimet më të fundit nga klinika jonë — përditësohen live nga @eurodent.vlore</p>
       </div>
 
       <div class="ig-live reveal">
@@ -238,19 +314,19 @@
           </div>
 
           <div class="ig-live__appbar">
-            <img src="images/doctor.jpg" alt="" class="ig-live__appbar-avatar" onerror="this.src='images/logo.png'">
+            <img src="images/logo.png" alt="" class="ig-live__appbar-avatar">
             <div class="ig-live__appbar-info">
-              <strong>@<span data-config="instagram.handle">fitoregrezda.qerimi</span></strong>
+              <strong>@<span data-config="instagram.handle">eurodent.vlore</span></strong>
               <span class="ig-live__live-dot"></span>
-              <span data-i18n="instagram.live">Live Feed</span>
+              <span data-i18n="instagram.live">Feed Live</span>
             </div>
-            <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-i18n="instagram.openIg">Open</a>
+            <a href="https://www.instagram.com/eurodent.vlore/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-i18n="instagram.openIg">Hap</a>
           </div>
 
           <div class="ig-live__screen" id="ig-live-frame">
             <div class="instagram__loading">
               <div class="instagram__spinner"></div>
-              <span data-i18n="instagram.loading">Loading latest posts…</span>
+              <span data-i18n="instagram.loading">Duke ngarkuar postimet…</span>
             </div>
           </div>
 
@@ -260,19 +336,19 @@
         <div class="ig-live__side">
           <div class="instagram__header-bar">
             <div class="instagram__profile">
-              <img src="images/doctor.jpg" alt="Dr. Fitore Grezda Qerimi" class="instagram__avatar" onerror="this.src='images/logo.png'">
+              <img src="images/logo.png" alt="Eurodent" class="instagram__avatar">
               <div>
-                <div class="instagram__handle">@<span data-config="instagram.handle">fitoregrezda.qerimi</span>
-                  <span data-i18n="instagram.role">General Dentist</span>
+                <div class="instagram__handle">@<span data-config="instagram.handle">eurodent.vlore</span>
+                  <span data-i18n="instagram.role">Klinikë Dentare · Vlorë</span>
                 </div>
               </div>
             </div>
-            <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow">
+            <a href="https://www.instagram.com/eurodent.vlore/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-              <span data-i18n="instagram.follow">Follow on Instagram</span>
+              <span data-i18n="instagram.follow">Ndiq në Instagram</span>
             </a>
           </div>
-          <p class="ig-live__hint" data-i18n="instagram.desc">Scroll through the latest posts from our clinic.</p>
+          <p class="ig-live__hint" data-i18n="instagram.desc">Shfletoni postimet më të fundit nga klinika jonë.</p>
         </div>
       </div>
 
@@ -284,44 +360,51 @@
   <section class="section booking" id="booking">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="booking.label">Schedule a Visit</span>
-        <h2 class="section__title" data-i18n="booking.title">Book Your Appointment</h2>
-        <p class="section__desc" data-i18n="booking.desc">Take the first step toward your dream smile. Fill in the form and we'll confirm via WhatsApp.</p>
+        <span class="section__label" data-i18n="booking.label">Planifiko Vizitën</span>
+        <h2 class="section__title" data-i18n="booking.title">Rezervo Terminin</h2>
+        <p class="section__desc" data-i18n="booking.desc">Hidhni hapin e parë drejt një buzëqeshjeje më të shëndetshme. Plotësoni formularin dhe do të konfirmojmë përmes WhatsApp.</p>
       </div>
 
       <div class="booking__wrapper">
         <div class="booking__info reveal">
-          <h3 data-i18n="booking.infoTitle">Let's Create Your Perfect Smile</h3>
-          <p data-i18n="booking.infoDesc">Whether you're interested in veneers, whitening, or a full smile makeover — we're here to guide you.</p>
+          <h3 data-i18n="booking.infoTitle">Le të Kujdesemi për Buzëqeshjen Tuaj</h3>
+          <p data-i18n="booking.infoDesc">Qoftë për implante, dizajn buzëqeshjeje, ortodonci apo kontroll rutinë — jemi këtu për t'ju ndihmuar.</p>
 
           <div class="booking__contact-item">
             <div class="booking__contact-icon">📞</div>
             <div>
-              <strong data-i18n="booking.phone">Phone</strong>
-              <span><a href="tel:38349356444" data-config="phone" style="color:inherit">+383 49 356 444</a></span>
+              <strong data-i18n="booking.phone">Telefoni</strong>
+              <span><a href="tel:355692241230" data-config="phone" style="color:inherit">+355 69 224 1230</a></span>
             </div>
           </div>
           <div class="booking__contact-item">
             <div class="booking__contact-icon">📍</div>
             <div>
-              <strong data-i18n="booking.location">Location</strong>
-              <span data-config="location">Gjakovë | Kosovo</span>
+              <strong data-i18n="booking.location">Lokacioni</strong>
+              <span data-config="location">Lagjia Pavarësia, Bulevardi Ismail Qemali, përballë Stadiumit Flamurtari, Vlorë</span>
             </div>
           </div>
           <div class="booking__contact-item">
             <div class="booking__contact-icon">📸</div>
             <div>
               <strong data-i18n="booking.instagram">Instagram</strong>
-              <span><a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" style="color:inherit">@fitoregrezda.qerimi</a></span>
+              <span><a href="https://www.instagram.com/eurodent.vlore/" target="_blank" rel="noopener" style="color:inherit">@eurodent.vlore</a></span>
+            </div>
+          </div>
+          <div class="booking__contact-item">
+            <div class="booking__contact-icon">🏠</div>
+            <div>
+              <strong data-i18n="booking.tour">Tur Virtual</strong>
+              <span><a href="https://my.matterport.com/show/?m=XgWBAaO5Ksr" target="_blank" rel="noopener" style="color:inherit" data-i18n="booking.tourLink">Eksploroni klinikën tonë</a></span>
             </div>
           </div>
 
           <div class="booking__hours">
-            <h4 data-i18n="booking.hours">Working Hours</h4>
+            <h4 data-i18n="booking.hours">Orari i Punës</h4>
             <ul>
-              <li><span data-i18n="booking.monFri">Mon – Fri</span><span data-config="workingHours.weekdays">09:00 – 18:00</span></li>
-              <li><span data-i18n="booking.saturday">Saturday</span><span data-config="workingHours.saturday">09:00 – 14:00</span></li>
-              <li><span data-i18n="booking.sunday">Sunday</span><span data-i18n="booking.closed">Closed</span></li>
+              <li><span data-i18n="booking.monFri">Hën – Pre</span><span data-config="workingHours.weekdays">09:00 – 18:00</span></li>
+              <li><span data-i18n="booking.saturday">E Shtunë</span><span data-config="workingHours.saturday">09:00 – 14:00</span></li>
+              <li><span data-i18n="booking.sunday">E Diel</span><span data-i18n="booking.closed">Mbyllur</span></li>
             </ul>
           </div>
         </div>
@@ -330,55 +413,55 @@
           <form id="booking-form">
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="name" data-i18n="booking.name">Full Name *</label>
-                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Your full name" required>
+                <label class="form__label" for="name" data-i18n="booking.name">Emri i Plotë *</label>
+                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Emri juaj i plotë" required>
               </div>
               <div class="form__group">
-                <label class="form__label" for="phone" data-i18n="booking.phoneLabel">Phone *</label>
-                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="+383 XX XXX XXX" required>
+                <label class="form__label" for="phone" data-i18n="booking.phoneLabel">Telefoni *</label>
+                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="+355 XX XXX XXXX" required>
               </div>
             </div>
             <div class="form__group">
               <label class="form__label" for="email" data-i18n="booking.email">Email</label>
-              <input class="form__input" type="email" id="email" name="email" data-i18n-placeholder="booking.emailPh" placeholder="your@email.com">
+              <input class="form__input" type="email" id="email" name="email" data-i18n-placeholder="booking.emailPh" placeholder="emaili@juaj.com">
             </div>
             <div class="form__group">
-              <label class="form__label" for="service" data-i18n="booking.service">Service *</label>
+              <label class="form__label" for="service" data-i18n="booking.service">Shërbimi *</label>
               <select class="form__select" id="service" name="service" required>
-                <option value="" data-i18n="booking.servicePh">Select a service</option>
-                <option value="Resin Composite Veneers" data-i18n="booking.opt1">Resin Composite Veneers</option>
-                <option value="Cosmetic Dentistry" data-i18n="booking.opt2">Cosmetic Dentistry</option>
-                <option value="E-max & Zirconia Prosthetics" data-i18n="booking.opt3">E-max & Zirconia Prosthetics</option>
-                <option value="Teeth Whitening" data-i18n="booking.opt4">Teeth Whitening</option>
-                <option value="Zirconia Bridges" data-i18n="booking.opt5">Zirconia Bridges</option>
-                <option value="Dental Surgery" data-i18n="booking.opt6">Dental Surgery</option>
-                <option value="Consultation" data-i18n="booking.opt7">General Consultation</option>
+                <option value="" data-i18n="booking.servicePh">Zgjidhni shërbimin</option>
+                <option value="Dental Services" data-i18n="booking.opt1">Shërbime Dentare</option>
+                <option value="Oral Surgery / Implants" data-i18n="booking.opt2">Kirurgji Orale / Implante</option>
+                <option value="Aesthetic Smile Design" data-i18n="booking.opt3">Dizajn Estetik i Buzëqeshjes</option>
+                <option value="Orthodontics" data-i18n="booking.opt4">Ortodonci</option>
+                <option value="Prosthetic Dentistry" data-i18n="booking.opt5">Protetikë</option>
+                <option value="Dental Therapy" data-i18n="booking.opt6">Terapi Dentare</option>
+                <option value="Consultation" data-i18n="booking.opt7">Konsultë e Përgjithshme</option>
               </select>
             </div>
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="date" data-i18n="booking.date">Preferred Date *</label>
+                <label class="form__label" for="date" data-i18n="booking.date">Data e Preferuar *</label>
                 <input class="form__input" type="date" id="date" name="date" required>
               </div>
               <div class="form__group">
-                <label class="form__label" for="time" data-i18n="booking.time">Preferred Time *</label>
+                <label class="form__label" for="time" data-i18n="booking.time">Ora e Preferuar *</label>
                 <input class="form__input" type="time" id="time" name="time" required>
               </div>
             </div>
             <div class="form__group">
-              <label class="form__label" for="message" data-i18n="booking.notes">Additional Notes</label>
-              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="Tell us about your goals…"></textarea>
+              <label class="form__label" for="message" data-i18n="booking.notes">Shënime Shtesë</label>
+              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="Na tregoni objektivat ose pyetjet tuaja…"></textarea>
             </div>
             <button type="submit" class="btn btn--primary form__submit">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              <span data-i18n="booking.submit">Send via WhatsApp</span>
+              <span data-i18n="booking.submit">Dërgo via WhatsApp</span>
             </button>
           </form>
 
           <div class="form__success" id="form-success">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            <h3 data-i18n="booking.successTitle">Request Sent!</h3>
-            <p data-i18n="booking.successDesc">Your appointment request has been sent via WhatsApp.</p>
+            <h3 data-i18n="booking.successTitle">Kërkesa u Dërgua!</h3>
+            <p data-i18n="booking.successDesc">Kërkesa juaj për termin u dërgua via WhatsApp. Do të konfirmojmë së shpejti.</p>
           </div>
         </div>
       </div>
@@ -391,36 +474,39 @@
       <div class="footer__grid">
         <div class="footer__brand">
           <div class="footer__logo">
-            <img src="images/logo.png" alt="Logo">
-            <span>Dr. Fitore Grezda</span>
+            <img src="images/logo.png" alt="Eurodent">
+            <span>Eurodent</span>
           </div>
-          <p data-i18n="footer.desc">Luxury cosmetic & restorative dentistry.</p>
+          <p data-i18n="footer.desc">Klinika Dentare Eurodent — shërbime dentare, implante, dizajn estetik i buzëqeshjes dhe ortodonci në Vlorë, Shqipëri.</p>
         </div>
         <div>
-          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <h4 data-i18n="footer.quickLinks">Linqe të Shpejta</h4>
           <ul class="footer__links">
-            <li><a href="#services" data-i18n="nav.services">Services</a></li>
-            <li><a href="#about" data-i18n="nav.about">About</a></li>
-            <li><a href="#instagram" data-i18n="nav.gallery">Gallery</a></li>
-            <li><a href="#booking" data-i18n="nav.book">Book Now</a></li>
+            <li><a href="#services" data-i18n="nav.services">Shërbimet</a></li>
+            <li><a href="#about" data-i18n="nav.about">Rreth Nesh</a></li>
+            <li><a href="#doctors" data-i18n="nav.doctors">Doktorët</a></li>
+            <li><a href="#team" data-i18n="nav.team">Ekipi</a></li>
+            <li><a href="#gallery" data-i18n="nav.gallery">Galeria</a></li>
+            <li><a href="#booking" data-i18n="nav.book">Rezervo</a></li>
           </ul>
         </div>
         <div>
-          <h4 data-i18n="footer.contact">Contact</h4>
+          <h4 data-i18n="footer.contact">Kontakt</h4>
           <ul class="footer__links">
-            <li><a href="tel:38349356444" data-config="phone">+383 49 356 444</a></li>
-            <li><a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener">@fitoregrezda.qerimi</a></li>
-            <li><a href="https://wa.me/38349356444" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="tel:355692241230" data-config="phone">+355 69 224 1230</a></li>
+            <li><a href="https://www.instagram.com/eurodent.vlore/" target="_blank" rel="noopener">@eurodent.vlore</a></li>
+            <li><a href="https://wa.me/355692241230" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://my.matterport.com/show/?m=XgWBAaO5Ksr" target="_blank" rel="noopener" data-i18n="booking.tour">Tur Virtual</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <span data-i18n="footer.rights">© 2026 Dr. Fitore Grezda Qerimi. All rights reserved.</span>
+        <span data-i18n="footer.rights">© 2026 Klinika Dentare Eurodent. Të gjitha të drejtat e rezervuara.</span>
         <div class="footer__social">
-          <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" aria-label="Instagram">
+          <a href="https://www.instagram.com/eurodent.vlore/" target="_blank" rel="noopener" aria-label="Instagram">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a href="https://wa.me/38349356444" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <a href="https://wa.me/355692241230" target="_blank" rel="noopener" aria-label="WhatsApp">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           </a>
         </div>
@@ -428,20 +514,18 @@
     </div>
   </footer>
 
-  <!-- WhatsApp Float -->
   <div class="whatsapp-float">
-    <span class="whatsapp-float__tooltip" data-i18n="wa.tooltip">Chat with us on WhatsApp</span>
-    <a href="https://wa.me/38349356444" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
+    <span class="whatsapp-float__tooltip" data-i18n="wa.tooltip">Bisedoni me ne në WhatsApp</span>
+    <a href="https://wa.me/355692241230" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
       <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
   </div>
 
-  <!-- Video Modal -->
   <div class="modal" id="video-modal">
     <div class="modal__content">
       <button class="modal__close" id="modal-close" aria-label="Close">&times;</button>
       <video class="modal__video" id="modal-video" controls>
-        <source src="images/video1.mp4" type="video/mp4">
+        <source src="images/video2.mp4" type="video/mp4">
       </video>
     </div>
   </div>

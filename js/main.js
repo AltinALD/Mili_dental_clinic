@@ -1,12 +1,12 @@
 /**
- * Dr. Fitore Grezda Qerimi — Main JavaScript
+ * Klinika Dentare Eurodent — Main JavaScript
  */
 
 (function () {
   'use strict';
 
   const config = window.SITE_CONFIG || {};
-  let currentLang = localStorage.getItem('drleka-lang') || config.defaultLang || 'en';
+  let currentLang = localStorage.getItem('eurodent-lang') || config.defaultLang || 'sq';
 
   function t(key) {
     const keys = key.split('.');
@@ -24,11 +24,10 @@
     return val;
   }
 
-  /* ---- i18n ---- */
   function applyLanguage(lang) {
-    if (!I18N[lang]) lang = 'en';
+    if (!I18N[lang]) lang = 'sq';
     currentLang = lang;
-    localStorage.setItem('drleka-lang', lang);
+    localStorage.setItem('eurodent-lang', lang);
     document.documentElement.lang = lang;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -74,7 +73,6 @@
     if (tooltip) tooltip.textContent = t('wa.tooltip');
   }
 
-  /* ---- Populate dynamic content from config ---- */
   function initConfig() {
     document.querySelectorAll('[data-config]').forEach((el) => {
       const key = el.dataset.config;
@@ -106,7 +104,6 @@
     }
   }
 
-  /* ---- Header scroll ---- */
   function initHeader() {
     const header = document.getElementById('header');
     if (!header) return;
@@ -120,7 +117,6 @@
     onScroll();
   }
 
-  /* ---- Mobile burger menu ---- */
   function initMobileMenu() {
     const toggle = document.getElementById('menu-toggle');
     const drawer = document.getElementById('drawer');
@@ -161,7 +157,6 @@
     });
   }
 
-  /* ---- Scroll reveal ---- */
   function initReveal() {
     const reveals = document.querySelectorAll('.reveal');
     if (!reveals.length) return;
@@ -181,7 +176,18 @@
     reveals.forEach((el) => observer.observe(el));
   }
 
-  /* ---- Video modal ---- */
+  function initHeroVideo() {
+    const video = document.querySelector('.hero-shell__video');
+    if (!video) return;
+    video.muted = true;
+    video.playsInline = true;
+    const play = () => video.play().catch(() => {});
+    play();
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) play();
+    });
+  }
+
   function initVideoModal() {
     const modal = document.getElementById('video-modal');
     const video = document.getElementById('modal-video');
@@ -215,7 +221,6 @@
     });
   }
 
-  /* ---- Booking form → WhatsApp ---- */
   function initBookingForm() {
     const form = document.getElementById('booking-form');
     const success = document.getElementById('form-success');
@@ -270,15 +275,12 @@
     }
   }
 
-  /* ---- Instagram live window ---- */
   function initInstagram() {
     const frame = document.getElementById('ig-live-frame');
     const feed = document.getElementById('instagram-feed');
     if (!frame || !config.instagram) return;
 
     const { beholdWidgetId, lightWidgetUrl, snapWidgetUrl, postUrls, url, handle } = config.instagram;
-
-    const loadingHtml = `<div class="instagram__loading"><div class="instagram__spinner"></div><span data-i18n="instagram.loading">${t('instagram.loading')}</span></div>`;
 
     if (beholdWidgetId) {
       frame.innerHTML = `<div class="ig-live__behold" data-behold-id="${beholdWidgetId}"></div>`;
@@ -330,17 +332,17 @@
     }
   }
 
-  /* ---- Init ---- */
   document.addEventListener('DOMContentLoaded', () => {
     initLanguage();
     initConfig();
     initHeader();
     initMobileMenu();
     initReveal();
+    initHeroVideo();
     initVideoModal();
     initBookingForm();
     initInstagram();
   });
 
-  window.drlekaI18n = { t, applyLanguage };
+  window.eurodentI18n = { t, applyLanguage };
 })();

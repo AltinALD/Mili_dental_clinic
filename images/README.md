@@ -1,12 +1,12 @@
 # Images Folder
 
-Place your media files here:
-
-| File | Description |
-|------|-------------|
-| `logo.png` | Brand logo (already included) |
-| `doctor.jpg` | Professional photo of Dr. Fitore Grezda Qerimi (hero background + portrait) |
-| `clinic.jpg` | Optional clinic/dental office photo (hero accent layer) |
-| `video1.mp4` | Clinic showcase / promotional video |
-
-Additional images (before/after, clinic photos) can also be added here for future use.
+| File | Use |
+|------|-----|
+| `logo.png` | Brand logo — tooth with EU stars |
+| `v1.mp4` | Hero header background video |
+| `video2.mp4` | About / clinic showcase video |
+| `dr1.png` | Doctor portrait (Meet Our Doctors) |
+| `dr2.png` | Dr. Edlira Haxhiu Bacaj (Meet Our Doctors) |
+| `teampic.png` | Full clinic team photo |
+| `clinic-care.png` | Professional clinic photo — patient care |
+| `clinic-treatment.png` | Professional clinic photo — treatment room |
