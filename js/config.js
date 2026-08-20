@@ -1,29 +1,33 @@
 /**
- * Klinika Dentare Eurodent — Site Configuration
+ * Mili Dent Dental Clinic — Site Configuration
+ * Rr. Halim Spahia, Ferizaj
  */
 const SITE_CONFIG = {
-  doctorName: 'Dr. Edlira Haxhiu Bacaj',
-  clinicName: 'Eurodent',
-  tagline: 'Dental Clinic · Vlorë',
-  phone: '+355 69 224 1230',
-  phoneRaw: '355692241230',
-  phoneAlt: '+355 33 222 728',
-  email: 'info@eurodent-vlore.com',
+  doctorName: 'Dr. Besim Ilazi',
+  doctors: ['Dr. Besim Ilazi', 'Dr. Qamil Ilazi'],
+  clinicName: 'Mili Dent',
+  tagline: 'Dental Clinic · Ferizaj',
+  // Add WhatsApp number when ready (digits only in phoneRaw, e.g. 3834xxxxxxx)
+  phone: '',
+  phoneRaw: '',
+  phoneAlt: '',
+  email: '',
   instagram: {
-    handle: 'eurodent.vlore',
-    url: 'https://www.instagram.com/eurodent.vlore/',
+    handle: 'mili_dental',
+    url: 'https://www.instagram.com/mili_dental/',
     beholdWidgetId: '',
     lightWidgetUrl: '',
     snapWidgetUrl: '',
     postUrls: [],
   },
-  virtualTour: 'https://my.matterport.com/show/?m=XgWBAaO5Ksr',
+  mapsUrl: 'https://maps.app.goo.gl/N1U8T',
+  virtualTour: '',
   defaultLang: 'sq',
-  location: 'Lagjia Pavarësia, Bulevardi Ismail Qemali, përballë Stadiumit Flamurtari, Vlorë',
-  locationShort: 'Vlorë | Albania',
+  location: 'Rr. Halim Spahia, Ferizaj',
+  locationShort: 'Ferizaj | Kosovo',
   workingHours: {
-    weekdays: '09:00 – 18:00',
-    saturday: '09:00 – 14:00',
+    weekdays: '10:00 – 18:00',
+    saturday: '10:00 – 18:00',
     sunday: 'Closed',
   },
 };

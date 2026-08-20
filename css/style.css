@@ -1,31 +1,30 @@
 /* ============================================
-   Klinika Dentare Eurodent — Vlorë
+   Mili Dent Dental Clinic — Ferizaj
    ============================================ */
 
 :root {
-  --blue-primary: #3d8fc4;
-  --blue-light: #7ec8e8;
-  --blue-dark: #2a6a96;
-  --accent: #3d8fc4;
-  --accent-deep: #1e5478;
+  --blue-primary: #1a1a1a;
+  --blue-light: #c9a227;
+  --blue-dark: #0a0a0a;
+  --accent: #c9a227;
+  --accent-deep: #a8841a;
   --gold: #c9a227;
   --gold-light: #e8d5a3;
   --wood: #c4a882;
   --white: #ffffff;
-  --off-white: #f5f8fb;
-  --cream: #f7f5f2;
-  --charcoal: #1a1f2e;
-  --text: #2c3345;
-  --text-muted: #6b7280;
-  --shadow-sm: 0 2px 8px rgba(26, 31, 46, 0.06);
-  --shadow-md: 0 8px 30px rgba(26, 31, 46, 0.1);
-  --shadow-lg: 0 20px 60px rgba(26, 31, 46, 0.15);
+  --off-white: #f6f4f0;
+  --cream: #f3f1ed;
+  --charcoal: #0a0a0a;
+  --text: #1c1c1c;
+  --text-muted: #6b6b6b;
+  --shadow-sm: 0 2px 8px rgba(10, 10, 10, 0.06);
+  --shadow-md: 0 8px 30px rgba(10, 10, 10, 0.1);
+  --shadow-lg: 0 20px 60px rgba(10, 10, 10, 0.15);
   --radius: 16px;
   --radius-lg: 24px;
   --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   --font-display: 'Playfair Display', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
-  /* legacy aliases used deeper in file */
   --purple-accent: var(--accent);
   --purple-deep: var(--accent-deep);
 }
@@ -330,7 +329,7 @@ body.menu-open {
   padding: 0.65rem 1.4rem;
   border-radius: 50px;
   font-weight: 600;
-  box-shadow: 0 4px 15px rgba(74, 159, 212, 0.35);
+  box-shadow: 0 4px 15px rgba(201, 162, 39, 0.35);
   transition: transform var(--transition), box-shadow var(--transition);
 }
 
@@ -340,7 +339,7 @@ body.menu-open {
 
 .nav__cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(74, 159, 212, 0.45);
+  box-shadow: 0 8px 25px rgba(201, 162, 39, 0.45);
   color: var(--white);
 }
 
@@ -485,7 +484,7 @@ body.menu-open {
 }
 
 .btn--glow {
-  box-shadow: 0 6px 28px rgba(74, 159, 212, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  box-shadow: 0 6px 28px rgba(201, 162, 39, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
 }
 
 .btn--pulse {
@@ -495,11 +494,11 @@ body.menu-open {
 @keyframes btn-pulse {
   0%, 100% {
     transform: scale(1);
-    box-shadow: 0 6px 28px rgba(74, 159, 212, 0.45), 0 0 0 0 rgba(74, 159, 212, 0.35);
+    box-shadow: 0 6px 28px rgba(201, 162, 39, 0.45), 0 0 0 0 rgba(201, 162, 39, 0.35);
   }
   50% {
     transform: scale(1.03);
-    box-shadow: 0 10px 36px rgba(74, 159, 212, 0.55), 0 0 0 12px rgba(74, 159, 212, 0);
+    box-shadow: 0 10px 36px rgba(201, 162, 39, 0.55), 0 0 0 12px rgba(201, 162, 39, 0);
   }
 }
 
@@ -836,26 +835,28 @@ body.menu-open {
 }
 
 .btn--primary {
-  background: linear-gradient(135deg, var(--blue-primary), var(--purple-accent));
+  background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
   color: var(--white);
-  box-shadow: 0 6px 20px rgba(74, 159, 212, 0.35);
+  box-shadow: 0 6px 20px rgba(10, 10, 10, 0.35);
+  border: 1px solid rgba(201, 162, 39, 0.35);
 }
 
 .btn--primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 30px rgba(74, 159, 212, 0.45);
+  box-shadow: 0 10px 30px rgba(201, 162, 39, 0.28);
+  border-color: var(--gold);
 }
 
 .btn--outline {
   background: transparent;
   color: var(--charcoal);
-  border: 2px solid rgba(26, 31, 46, 0.15);
+  border: 2px solid rgba(10, 10, 10, 0.15);
 }
 
 .btn--outline:hover {
-  border-color: var(--blue-primary);
-  color: var(--blue-dark);
-  background: rgba(74, 159, 212, 0.05);
+  border-color: var(--gold);
+  color: var(--charcoal);
+  background: rgba(201, 162, 39, 0.08);
 }
 
 /* ---- Section shared ---- */
@@ -940,7 +941,7 @@ body.menu-open {
   width: 56px;
   height: 56px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(74, 159, 212, 0.12), rgba(123, 94, 167, 0.12));
+  background: linear-gradient(135deg, rgba(201, 162, 39, 0.12), rgba(201, 162, 39, 0.12));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1073,6 +1074,23 @@ body.menu-open {
   overflow: hidden;
 }
 
+.doctor-card__photo--initials {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3/4;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(201, 162, 39, 0.35), transparent 45%),
+    linear-gradient(160deg, #1a1a1a 0%, #0a0a0a 100%);
+}
+
+.doctor-card__photo--initials span {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--gold-light);
+}
+
 .doctor-card__photo img {
   width: 100%;
   aspect-ratio: 3/4;
@@ -1121,13 +1139,13 @@ body.menu-open {
 }
 
 .gallery__grid--clinic {
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
   grid-template-rows: auto;
   min-height: 0;
 }
 
 .gallery__grid--clinic .gallery__item {
-  aspect-ratio: 4/3;
+  aspect-ratio: 3/4;
 }
 
 .gallery__item {
@@ -1307,12 +1325,12 @@ body.menu-open {
   color: var(--blue-primary);
   padding: 0.35rem 0.65rem;
   border-radius: 8px;
-  background: rgba(74, 159, 212, 0.1);
+  background: rgba(201, 162, 39, 0.1);
   transition: var(--transition);
 }
 
 .ig-live__appbar-btn:hover {
-  background: rgba(74, 159, 212, 0.2);
+  background: rgba(201, 162, 39, 0.2);
 }
 
 .ig-live__screen {
@@ -1443,7 +1461,7 @@ body.menu-open {
   padding: 3rem 2rem;
   background: var(--white);
   border-radius: var(--radius-lg);
-  border: 2px dashed rgba(74, 159, 212, 0.25);
+  border: 2px dashed rgba(201, 162, 39, 0.25);
 }
 
 .instagram__placeholder p {
@@ -1464,7 +1482,7 @@ body.menu-open {
 .instagram__spinner {
   width: 28px;
   height: 28px;
-  border: 3px solid rgba(74, 159, 212, 0.2);
+  border: 3px solid rgba(201, 162, 39, 0.2);
   border-top-color: var(--blue-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
@@ -1489,7 +1507,7 @@ body.menu-open {
   right: -20%;
   width: 60%;
   height: 150%;
-  background: radial-gradient(ellipse, rgba(74, 159, 212, 0.15) 0%, transparent 60%);
+  background: radial-gradient(ellipse, rgba(201, 162, 39, 0.15) 0%, transparent 60%);
   pointer-events: none;
 }
 

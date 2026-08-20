@@ -1,12 +1,13 @@
 /**
- * Klinika Dentare Eurodent — Main JavaScript
+ * Mili Dent Dental Clinic — Main JavaScript
  */
 
 (function () {
   'use strict';
 
   const config = window.SITE_CONFIG || {};
-  let currentLang = localStorage.getItem('eurodent-lang') || config.defaultLang || 'sq';
+  const LANG_KEY = 'mili-dent-lang';
+  let currentLang = localStorage.getItem(LANG_KEY) || config.defaultLang || 'sq';
 
   function t(key) {
     const keys = key.split('.');
@@ -24,10 +25,14 @@
     return val;
   }
 
+  function hasWhatsApp() {
+    return Boolean(config.phoneRaw && String(config.phoneRaw).trim());
+  }
+
   function applyLanguage(lang) {
     if (!I18N[lang]) lang = 'sq';
     currentLang = lang;
-    localStorage.setItem('eurodent-lang', lang);
+    localStorage.setItem(LANG_KEY, lang);
     document.documentElement.lang = lang;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -53,6 +58,12 @@
       btn.setAttribute('aria-pressed', btn.dataset.lang === lang ? 'true' : 'false');
     });
 
+    const submitLabel = document.querySelector('#booking-submit [data-i18n], #booking-submit span');
+    if (submitLabel) {
+      submitLabel.textContent = hasWhatsApp() ? t('booking.submitWa') : t('booking.submitIg');
+      submitLabel.setAttribute('data-i18n', hasWhatsApp() ? 'booking.submitWa' : 'booking.submitIg');
+    }
+
     updateWhatsAppLinks();
   }
 
@@ -64,12 +75,18 @@
   }
 
   function updateWhatsAppLinks() {
-    const msg = encodeURIComponent(t('wa.defaultMsg'));
+    const float = document.getElementById('whatsapp-float');
     const waBtn = document.getElementById('whatsapp-btn');
-    if (waBtn && config.phoneRaw) {
-      waBtn.href = `https://wa.me/${config.phoneRaw}?text=${msg}`;
-    }
     const tooltip = document.querySelector('.whatsapp-float__tooltip');
+
+    if (!hasWhatsApp()) {
+      if (float) float.hidden = true;
+      return;
+    }
+
+    if (float) float.hidden = false;
+    const msg = encodeURIComponent(t('wa.defaultMsg'));
+    if (waBtn) waBtn.href = `https://wa.me/${config.phoneRaw}?text=${msg}`;
     if (tooltip) tooltip.textContent = t('wa.tooltip');
   }
 
@@ -93,6 +110,9 @@
       }
     });
 
+    const phoneRow = document.getElementById('booking-phone-row');
+    if (phoneRow) phoneRow.hidden = !config.phone;
+
     const igFollow = document.getElementById('instagram-follow');
     if (igFollow && config.instagram?.url) {
       igFollow.href = config.instagram.url;
@@ -101,6 +121,13 @@
     const igOpenBtn = document.getElementById('ig-open-btn');
     if (igOpenBtn && config.instagram?.url) {
       igOpenBtn.href = config.instagram.url;
+    }
+
+    const mapsLinks = document.querySelectorAll('a[href*="maps.app.goo.gl"]');
+    if (config.mapsUrl) {
+      mapsLinks.forEach((a) => {
+        a.href = config.mapsUrl;
+      });
     }
   }
 
@@ -221,6 +248,30 @@
     });
   }
 
+  function buildBookingMessage(data) {
+    const name = data.get('name')?.trim();
+    const phone = data.get('phone')?.trim();
+    const email = data.get('email')?.trim();
+    const service = data.get('service');
+    const date = data.get('date');
+    const time = data.get('time');
+    const message = data.get('message')?.trim();
+
+    return [
+      t('booking.waSubject'),
+      '',
+      `${t('booking.waName')} ${name}`,
+      `${t('booking.waPhone')} ${phone}`,
+      email ? `${t('booking.waEmail')} ${email}` : '',
+      `${t('booking.waService')} ${service}`,
+      `${t('booking.waDate')} ${date}`,
+      `${t('booking.waTime')} ${time}`,
+      message ? `${t('booking.waNotes')} ${message}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+  }
+
   function initBookingForm() {
     const form = document.getElementById('booking-form');
     const success = document.getElementById('form-success');
@@ -232,32 +283,27 @@
       const data = new FormData(form);
       const name = data.get('name')?.trim();
       const phone = data.get('phone')?.trim();
-      const email = data.get('email')?.trim();
       const service = data.get('service');
       const date = data.get('date');
       const time = data.get('time');
-      const message = data.get('message')?.trim();
 
       if (!name || !phone || !service || !date || !time) {
         alert(t('booking.alertRequired'));
         return;
       }
 
-      const text = [
-        t('booking.waSubject'),
-        '',
-        `${t('booking.waName')} ${name}`,
-        `${t('booking.waPhone')} ${phone}`,
-        email ? `${t('booking.waEmail')} ${email}` : '',
-        `${t('booking.waService')} ${service}`,
-        `${t('booking.waDate')} ${date}`,
-        `${t('booking.waTime')} ${time}`,
-        message ? `${t('booking.waNotes')} ${message}` : '',
-      ]
-        .filter(Boolean)
-        .join('\n');
+      const text = buildBookingMessage(data);
 
-      window.open(`https://wa.me/${config.phoneRaw}?text=${encodeURIComponent(text)}`, '_blank');
+      if (hasWhatsApp()) {
+        window.open(`https://wa.me/${config.phoneRaw}?text=${encodeURIComponent(text)}`, '_blank');
+      } else if (config.instagram?.url) {
+        try {
+          navigator.clipboard?.writeText(text);
+        } catch (_) {
+          /* ignore */
+        }
+        window.open(config.instagram.url, '_blank');
+      }
 
       form.style.display = 'none';
       success?.classList.add('show');
@@ -344,5 +390,5 @@
     initInstagram();
   });
 
-  window.eurodentI18n = { t, applyLanguage };
+  window.miliDentI18n = { t, applyLanguage };
 })();

@@ -1,80 +1,45 @@
-# Dr. Fitore Grezda Qerimi — Luxury Dental Website
+# Mili Dent — Dental Clinic Website
 
-A premium, mobile-responsive website for **Dr. Fitore Grezda Qerimi** — cosmetic & restorative dentistry in Gjakovë, Kosovo.
+Premium, mobile-responsive website for **Mili Dental Clinic** in Ferizaj, Kosovo.
 
 ## Features
 
-- Luxury design with blue, purple & gold brand palette
-- Custom FG logo included
-- **English & Albanian (SQ)** language switcher
-- Appointment booking via WhatsApp
-- Services showcase (Veneers, E-max, Zirconia, Whitening, etc.)
-- **Live Instagram feed** in phone-style window
-- Floating WhatsApp button
-- **Burger menu** with overlay (tablet & mobile)
+- Black & gold brand palette matching clinic identity
+- Hero video (`images/v1.mp4`)
+- English & Albanian (SQ) language switcher
+- Appointment booking via WhatsApp (when phone is set) or Instagram
+- Services: surgery, zirconia/E-Max crowns, smile design, aligners
+- Live Instagram feed for `@mili_dental`
+- Burger menu with overlay
 
 ## Quick Start
 
-1. **Add your media** to the `images/` folder:
-   - `doctor.jpg` — professional photo of the doctor
-   - `video1.mp4` — clinic showcase video
-   - `logo.png` — brand logo (FG monogram)
-
-2. **Open the site** locally:
-   - XAMPP: `http://localhost/dr-fitore/`
-   - Or open `index.html` in a browser
-
-3. **Enable live Instagram feed** (recommended for best results):
-   - **Option A — LightWidget** (free): [lightwidget.com](https://lightwidget.com) → connect `@fitoregrezda.qerimi` → copy embed URL → paste in `js/config.js` → `lightWidgetUrl`
-   - **Option B — Behold** (free): [behold.so](https://behold.so) → connect Instagram → copy widget ID → `beholdWidgetId`
-   - **Option C — Default**: Uses Instagram embed iframe automatically (works out of the box)
-
-4. **Language**: Click **EN** or **SQ** in the header to switch between English and Albanian.
+1. Open locally: `http://localhost/mili-dent/`
+2. Edit `js/config.js` to add the clinic WhatsApp number (`phone` / `phoneRaw`)
+3. Optional: connect a LightWidget / Behold feed for a richer Instagram grid
 
 ## Project Structure
 
 ```
-dr-fitore/
-├── index.html          # Main page
-├── css/
-│   └── style.css       # All styles
-├── js/
-│   ├── config.js       # Site settings (phone, Instagram, hours)
-│   ├── i18n.js         # EN / SQ translations
-│   └── main.js         # Interactivity & booking
-├── images/
-│   ├── logo.png        # Brand logo
-│   ├── doctor.jpg      # Doctor photo
-│   └── video1.mp4      # Clinic video
-└── README.md
+mili-dent/
+├── index.html
+├── css/style.css
+├── js/config.js      # phone, Instagram, hours, location
+├── js/i18n.js        # EN / SQ
+├── js/main.js
+└── images/
+    ├── logo.svg
+    ├── v1.mp4        # hero
+    ├── video2.mp4    # about
+    ├── dr1.png       # Dr. Besim Ilazi
+    ├── dr2.png       # gallery / team care
+    ├── clinic12.png
+    └── clinic3.png
 ```
 
-## Deploy to GitHub Pages
+## Contact (from Instagram)
 
-1. Push this repo to GitHub
-2. Go to **Settings → Pages**
-3. Source: **Deploy from branch** → `main` → `/ (root)`
-4. Your site will be live at `https://YOUR_USERNAME.github.io/dr-fitore/`
-
-## Configuration
-
-Edit `js/config.js` to update:
-
-| Setting | Description |
-|---------|-------------|
-| `phone` / `phoneRaw` | Contact number |
-| `instagram.beholdWidgetId` | Live Instagram feed |
-| `instagram.postUrls` | Fallback embedded posts |
-| `workingHours` | Clinic schedule |
-| `location` | Clinic location |
-
-## Contact
-
-- **Phone:** +383 49 356 444
-- **Instagram:** [@fitoregrezda.qerimi](https://www.instagram.com/fitoregrezda.qerimi/)
-- **Clinic:** [@medicaldent.ks](https://www.instagram.com/medicaldent.ks/)
-- **WhatsApp:** [Chat now](https://wa.me/38349356444)
-
----
-
-Built with ❤️ for Dr. Fitore Grezda Qerimi
+- **Instagram:** [@mili_dental](https://www.instagram.com/mili_dental/)
+- **Doctors:** Dr. Besim Ilazi · Dr. Qamil Ilazi
+- **Hours:** Mon–Sat 10:00–18:00
+- **Address:** Rr. Halim Spahia, Ferizaj
